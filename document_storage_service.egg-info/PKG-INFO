@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: document-storage-service
+Version: 0.1.0
+Summary: Mini FastAPI сервис для версионирования файлов и анализа
+Requires-Python: >=3.10
+Requires-Dist: fastapi>=0.111.0
+Requires-Dist: uvicorn>=0.30.0
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: python-multipart>=0.0.9
+Provides-Extra: dev
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: pytest; extra == "dev"
